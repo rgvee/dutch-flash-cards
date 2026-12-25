@@ -1,4 +1,4 @@
-const CACHE_NAME = "dutch-fc-v20";
+const CACHE_NAME = "dutch-fc-v21";
 const ASSETS = [
   "./",
   "./index.html",
@@ -6,6 +6,7 @@ const ASSETS = [
   "./app.js",
   "./scheduler.js",
   "./data.js",
+  "./writing-words.js",
   "./manifest.json",
   "./icons/icon-192.png",
   "./icons/icon-512.png",

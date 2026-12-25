@@ -252,6 +252,57 @@
     else if (state.screen === "home") renderHome();
     else if (state.screen === "study") renderStudy();
     else if (state.screen === "browse") renderBrowse();
+    else if (state.screen === "words") renderWords();
+  }
+
+  // Reference-only list of writing-exam words (no cards, no progress).
+  function renderWords() {
+    app.innerHTML = `
+      <div class="screen words">
+        <div class="browse-sticky">
+          <div class="topbar">
+            <button class="link" id="words-back-btn">← Back</button>
+            <span class="remaining" id="words-count"></span>
+          </div>
+          <h1>Writing words</h1>
+          <input type="search" id="words-search" placeholder="Search Dutch or English...">
+        </div>
+        <div id="words-list"></div>
+        <p class="words-note">* = meaning not given by the teacher's documents</p>
+      </div>
+    `;
+    document.getElementById("words-back-btn").addEventListener("click", () => {
+      state.screen = "picker";
+      render();
+    });
+    const listEl = document.getElementById("words-list");
+    const countEl = document.getElementById("words-count");
+    const searchEl = document.getElementById("words-search");
+
+    function draw() {
+      const q = searchEl.value.trim().toLowerCase();
+      let shown = 0;
+      listEl.innerHTML = WRITING_WORDS.map((section) => {
+        const rows = section.rows.filter(
+          ([nl, en]) => !q || nl.toLowerCase().includes(q) || en.toLowerCase().includes(q)
+        );
+        if (rows.length === 0) return "";
+        shown += rows.length;
+        return `
+          <h2 class="words-heading">${escapeHtml(section.title)}</h2>
+          <div class="words-table">
+            ${rows
+              .map(
+                ([nl, en]) =>
+                  `<div class="words-row"><span class="words-nl">${escapeHtml(nl)}</span><span class="words-en">${escapeHtml(en)}</span></div>`
+              )
+              .join("")}
+          </div>`;
+      }).join("");
+      countEl.textContent = `${shown} entries`;
+    }
+    searchEl.addEventListener("input", draw);
+    draw();
   }
 
   function renderPicker() {
@@ -262,10 +313,18 @@
         <div class="profile-list">
           ${PROFILES.map((p) => `<button class="primary big profile-btn" data-profile="${escapeHtml(p)}">${escapeHtml(p)}</button>`).join("")}
         </div>
+        <p class="subtitle">Reference</p>
+        <div class="profile-list">
+          <button class="secondary big" id="writing-words-btn">Writing words</button>
+        </div>
       </div>
     `;
     app.querySelectorAll(".profile-btn").forEach((btn) => {
       btn.addEventListener("click", () => selectProfile(btn.dataset.profile));
+    });
+    document.getElementById("writing-words-btn").addEventListener("click", () => {
+      state.screen = "words";
+      render();
     });
   }
 

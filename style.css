@@ -435,3 +435,23 @@ button {
 .w-breakdown {
   font-style: italic;
 }
+
+/* Writing words reference screen */
+.words h1 { margin: 4px 0 8px; }
+.words-heading {
+  font-size: 1.05rem;
+  margin: 18px 0 6px;
+  padding-bottom: 4px;
+  border-bottom: 2px solid var(--orange);
+}
+.words-table { display: flex; flex-direction: column; }
+.words-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 2px;
+  border-bottom: 1px solid var(--border);
+}
+.words-nl { font-weight: 600; flex: 1 1 45%; }
+.words-en { flex: 1 1 55%; text-align: right; color: var(--muted); }
+.words-note { font-size: 0.8rem; color: var(--muted); margin-top: 16px; }
