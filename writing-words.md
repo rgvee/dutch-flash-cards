@@ -215,3 +215,160 @@ Meanings marked with * are not glossed in the teacher's documents (they come fro
 | Ik kan niet komen. | I cannot come. |
 | Ik wil een oplossing van de problemen. | I want a solution to the problems. |
 | Ik wil mijn geld terug. | I want my money back. |
+
+## 11. Reading the task (from the practice sheets)
+| Dutch | English |
+|---|---|
+| de opdracht | task, assignment |
+| Schrijf hele zinnen | write complete sentences |
+| de zin / de zinnen | sentence(s) |
+| minimaal | at least |
+| Schrijf minimaal 3 zinnen | write at least 3 sentences |
+| Denk bijvoorbeeld aan | think, for example, of |
+| Bedenk zelf | think up yourself |
+| de plaatjes / Gebruik de plaatjes | the pictures / use the pictures |
+| invullen / Vul het formulier in | fill in / fill in the form |
+| het onderwerp | subject (of an e-mail) |
+| Dit is mijn tekst over ... | this is my text about ... |
+| de gegevens | details, data |
+| de persoonsgegevens | personal details |
+| het telefoonnummer | phone number |
+| het e-mailadres | e-mail address |
+| de plaats | place, town |
+| de datum | date |
+| Zeg dat ... | say that ... |
+| Vertel (over) ... | tell (about) ... |
+| de vraag / de vragen | question(s) |
+| Stel een vraag | ask a question |
+| Sluit de e-mail correct af | end the e-mail correctly |
+| Bied uw excuses aan | offer your apologies |
+| Noem de problemen | name the problems |
+| Stel een oplossing voor | suggest a solution |
+
+## 12. E-mail and polite phrases (from the practice sheets)
+| Dutch | English |
+|---|---|
+| Hoogachtend, | Yours faithfully (formal close) |
+| Lieve ..., | Dear ... (very informal) |
+| Hoi ..., | Hi ... |
+| Groeten, | Regards |
+| Dank je wel | thank you (informal) |
+| Bedankt voor je hulp | thanks for your help |
+| Willen jullie ...? | would you (pl.) like to ...? |
+| Wil je ...? / Wil jij ...? | do you want to ...? |
+| Kunnen jullie ...? | can you (pl.) ...? |
+| Kunt u ...? | can you (formal) ...? |
+| Kan ik ... krijgen? | can I get ...? |
+| Ik wil graag ... | I would like ... |
+| Ik vind ... leuk | I like ... |
+| Ik vind ... niet leuk | I do not like ... |
+| Het is gezellig | it is cosy, nice |
+
+## 13. Problems, complaints and the neighbourhood (from the practice sheets)
+| Dutch | English |
+|---|---|
+| het probleem / de problemen | problem(s) |
+| de klacht / de klachten | complaint(s) |
+| Klachten over ... | complaints about ... |
+| de oplossing | solution |
+| de kosten | costs |
+| de melding | report, notification |
+| de overlast | nuisance |
+| ontevreden | dissatisfied |
+| verkeerd | wrong |
+| te laat | too late |
+| zo snel mogelijk | as soon as possible |
+| de rommel | litter, mess |
+| de afvalbak | rubbish bin |
+| de asbak | ashtray |
+| roken | smoke |
+| gooien | throw |
+| opruimen | tidy up |
+| de grond | ground |
+| vies | dirty |
+| schoon | clean (adjective) |
+| afwassen / de afwas | wash dishes / the dishes |
+| goedkeuren | approve |
+| de vergunning | permit |
+| de gemeente | municipality, council |
+| de wijk | district, area |
+| de buurtbewoners | local residents |
+| de krant | newspaper |
+
+## 14. Home and housing (from the practice sheets)
+| Dutch | English |
+|---|---|
+| de huur | rent |
+| de woning | home, dwelling |
+| het appartement | apartment |
+| de verhuizing | the move |
+| verhuizen | move (house) |
+| verhuisd | moved |
+| wonen | live, reside |
+| de woningbouwvereniging | housing association |
+| de keuken | kitchen |
+| de badkamer | bathroom |
+| de tuin / het tuintje | garden / small garden |
+| de wasmachine | washing machine |
+| de douche | shower |
+| de vloer | floor |
+| gezellig | cosy, pleasant |
+| klein | small |
+| het huisdier / de huisdieren | pet(s) |
+| de kat / de katten | cat(s) |
+| de eigenaar | owner |
+
+## 15. Work, school and services (from the practice sheets)
+| Dutch | English |
+|---|---|
+| de werkgever | employer |
+| het bedrijf | company |
+| de medewerker | employee |
+| solliciteren | apply for a job |
+| het sollicitatieformulier | job application form |
+| de functie | position, job role |
+| de ervaring / de werkervaring | experience / work experience |
+| het vrijwilligerswerk / de vrijwilliger | volunteer work / volunteer |
+| het huiswerk | homework |
+| de docent | teacher |
+| het examen | exam |
+| oefenen | practise |
+| studeren | study |
+| het diploma | diploma |
+| de inburgeringscursus | integration course |
+| de taal | language |
+| de mensen | people |
+| gratis | free (no cost) |
+| vaak | often |
+| druk | busy |
+| het abonnement | subscription |
+| opzeggen | cancel (a subscription) |
+| afzeggen | cancel (an appointment, lesson) |
+| de bezorging | delivery |
+| de bestelling | order |
+| de inschrijving / het inschrijfformulier | registration / registration form |
+| aanmelden / de aanmelding | register / registration |
+| aanvragen | apply for, request |
+| de kaart | card |
+| de korting | discount |
+| de verzekering | insurance |
+| de inbraak | burglary |
+| stelen / gestolen | steal / stolen |
+| de kinderopvang | childcare |
+| de voorkeur | preference |
+| allergisch | allergic |
+| de vegetariër | vegetarian |
+| de groentes | vegetables |
+| het gerecht | dish (meal) |
+| de ingrediënten | ingredients |
+| de kookcursus | cooking course |
+| de uitnodiging | invitation |
+| de begrafenis | funeral |
+| overleden | died, deceased |
+| gescheiden | divorced |
+| de tante | aunt |
+| sporten / de sport | to do sport / sport |
+| zwemmen / het zwembad | swim / swimming pool |
+| gezond / ongezond | healthy / unhealthy |
+| schadelijk | harmful |
+| verzorgen | take care of |

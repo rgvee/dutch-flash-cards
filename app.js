@@ -268,7 +268,7 @@
           <input type="search" id="words-search" placeholder="Search Dutch or English...">
         </div>
         <div id="words-list"></div>
-        <p class="words-note">* = meaning not given by the teacher's documents</p>
+        <p class="words-note">* = meaning not given by the teacher's documents. Sections marked "from the practice sheets" come from the practice PDF; those meanings are not from the teacher's glossary.</p>
       </div>
     `;
     document.getElementById("words-back-btn").addEventListener("click", () => {
