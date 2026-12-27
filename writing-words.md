@@ -418,3 +418,89 @@ Meanings marked with * are not glossed in the teacher's documents (they come fro
 | bij | at (someone's place) |
 | bij de tandarts | at the dentist's |
 | bij de buren | at the neighbours' |
+
+## 17. The irregular and modal verbs, form by form
+| Dutch | English |
+|---|---|
+| **zijn** | **be** |
+| ik ben | I am |
+| jij / je / u bent | you are |
+| hij / zij / het is | he / she / it is |
+| wij / jullie / zij zijn | we / you all / they are |
+| Ben jij? | Are you? |
+| **hebben** | **have** |
+| ik heb | I have |
+| jij / je hebt | you have |
+| u heeft | you (formal) have |
+| hij / zij / het heeft | he / she / it has |
+| wij / jullie / zij hebben | we / you all / they have |
+| Heb jij? | Do you have? |
+| **komen** | **come** |
+| ik kom | I come |
+| jij / je / u komt | you come |
+| hij / zij / het komt | he / she / it comes |
+| wij / jullie / zij komen | we / you all / they come |
+| Kom jij? | Do you come? |
+| **doen** | **do** |
+| ik doe | I do |
+| jij / je / u doet | you do |
+| hij / zij / het doet | he / she / it does |
+| wij / jullie / zij doen | we / you all / they do |
+| Doe jij? | Do you do? |
+| **staan** | **stand** |
+| ik sta | I stand |
+| jij / je / u staat | you stand |
+| hij / zij / het staat | he / she / it stands |
+| wij / jullie / zij staan | we / you all / they stand |
+| Sta jij? | Do you stand? |
+| **gaan** | **go** |
+| ik ga | I go |
+| jij / je / u gaat | you go |
+| hij / zij / het gaat | he / she / it goes |
+| wij / jullie / zij gaan | we / you all / they go |
+| Ga jij? | Do you go? |
+| **slaan** | **hit** |
+| ik sla | I hit |
+| jij / je / u slaat | you hit |
+| hij / zij / het slaat | he / she / it hits |
+| wij / jullie / zij slaan | we / you all / they hit |
+| Sla jij? | Do you hit? |
+| **willen** | **want** |
+| ik wil | I want |
+| jij / je / u wilt | you want |
+| hij / zij / het wil | he / she / it wants |
+| wij / jullie / zij willen | we / you all / they want |
+| Wil jij? | Do you want? |
+| **kunnen** | **can, be able to** |
+| ik kan | I can |
+| jij / je / u kan (kunt) | you can |
+| hij / zij / het kan | he / she / it can |
+| wij / jullie / zij kunnen | we / you all / they can |
+| Kan jij? | Can you? |
+| **zullen** | **shall** |
+| ik zal | I shall |
+| jij / je / u zal (zult) | you shall |
+| hij / zij / het zal | he / she / it shall |
+| wij / jullie / zij zullen | we / you all / they shall |
+| Zal jij? | Shall you? (a proposal) |
+| **mogen** | **may, allowed to** |
+| ik mag | I may |
+| jij / je / u mag | you may |
+| hij / zij / het mag | he / she / it may |
+| wij / jullie / zij mogen | we / you all / they may |
+| Mag jij? | May you? |
+| **moeten** | **must (regular)** |
+| ik moet | I must |
+| jij / je / u moet | you must |
+| hij / zij / het moet | he / she / it must |
+| wij / jullie / zij moeten | we / you all / they must |
+| Moet jij? | Must you? |
+| **The past forms** | **(same for ik and u)** |
+| was (zijn) | was |
+| Ik was 01-09-2026 bij de tandarts. | I was at the dentist on 01-09-2026. |
+| had (hebben) | had |
+| Ik had kiespijn. | I had toothache. |
+| zat (zitten) | sat |
+| Ik zat in bus 356. | I sat on bus 356. |
+| ging (gaan) | went |
+| De bus ging naar Amersfoort. | The bus went to Amersfoort. |
