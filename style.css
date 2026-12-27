@@ -455,3 +455,5 @@ button {
 .words-nl { font-weight: 600; flex: 1 1 45%; }
 .words-en { flex: 1 1 55%; text-align: right; color: var(--muted); }
 .words-note { font-size: 0.8rem; color: var(--muted); margin-top: 16px; }
+
+.words-hint { color: var(--muted); font-weight: 400; font-size: 0.85rem; margin-left: 6px; }

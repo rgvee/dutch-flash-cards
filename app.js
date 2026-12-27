@@ -284,7 +284,11 @@
       let shown = 0;
       listEl.innerHTML = WRITING_WORDS.map((section) => {
         const rows = section.rows.filter(
-          ([nl, en]) => !q || nl.toLowerCase().includes(q) || en.toLowerCase().includes(q)
+          ([nl, en, hint]) =>
+            !q ||
+            nl.toLowerCase().includes(q) ||
+            en.toLowerCase().includes(q) ||
+            (hint || "").toLowerCase().includes(q)
         );
         if (rows.length === 0) return "";
         shown += rows.length;
@@ -293,8 +297,8 @@
           <div class="words-table">
             ${rows
               .map(
-                ([nl, en]) =>
-                  `<div class="words-row"><span class="words-nl">${escapeHtml(nl)}</span><span class="words-en">${escapeHtml(en)}</span></div>`
+                ([nl, en, hint]) =>
+                  `<div class="words-row"><span class="words-nl">${escapeHtml(nl)}${hint ? ` <span class="words-hint">${escapeHtml(hint)}</span>` : ""}</span><span class="words-en">${escapeHtml(en)}</span></div>`
               )
               .join("")}
           </div>`;

@@ -1,5 +1,5 @@
 // Reference list for the writing exam (generated from writing-words.md).
-// Sections: [{ title, rows: [[dutch, english], ...] }]. * = meaning not glossed by the teacher.
+// Sections: [{ title, rows: [[dutch, english, optionalGreyHint], ...] }]. * = meaning not glossed by the teacher.
 const WRITING_WORDS = [
  {
   "title": "Form fields",
@@ -188,15 +188,18 @@ const WRITING_WORDS = [
   "rows": [
    [
     "het liefst",
-    "prefer, most of all"
+    "prefer, most of all",
+    "Ik kook het liefst pasta"
    ],
    [
     "graag",
-    "like to"
+    "like to",
+    "Ik lees graag"
    ],
    [
     "niet",
-    "not"
+    "not",
+    "Ik kan niet komen"
    ],
    [
     "ook",
@@ -208,23 +211,58 @@ const WRITING_WORDS = [
    ],
    [
     "naar",
-    "to (also: kijken naar, luisteren naar)"
+    "to",
+    "naar de markt"
    ],
    [
-    "in / met / op / om / aan / voor",
-    "in / with / on, at / at (time) / about (denken aan) / in front of"
+    "in",
+    "in",
+    "in het park"
+   ],
+   [
+    "met",
+    "with",
+    "met mijn partner"
+   ],
+   [
+    "op",
+    "on, at",
+    "op vakantie"
+   ],
+   [
+    "om",
+    "at (a time)",
+    "om 7 uur"
+   ],
+   [
+    "aan",
+    "about",
+    "denken aan"
+   ],
+   [
+    "voor",
+    "for, in front of",
+    "voor de klas"
+   ],
+   [
+    "bij",
+    "at (someone's place)",
+    "bij de tandarts"
    ],
    [
     "per",
-    "per (1 keer per week); from (per 01-01-2027)"
+    "per, from",
+    "1 keer per week"
    ],
    [
     "van",
-    "of, about*"
+    "of, about",
+    "het merk van mijn mobiel"
    ],
    [
     "elke",
-    "every* (elke nacht = every night)"
+    "every*",
+    "elke nacht"
    ],
    [
     "dit",
@@ -233,51 +271,72 @@ const WRITING_WORDS = [
   ]
  },
  {
-  "title": "The irregular and modal verbs",
+  "title": "The irregular and modal verbs (grey = ik, jij/u, hij, wij, question)",
   "rows": [
    [
     "zijn",
-    "be"
+    "be",
+    "ben, bent, is, zijn, ben jij?"
    ],
    [
     "hebben",
-    "have"
+    "have",
+    "heb, hebt (u heeft), heeft, hebben, heb jij?"
    ],
    [
-    "staan / gaan / slaan",
-    "stand / go / hit"
+    "staan",
+    "stand",
+    "sta, staat, staat, staan, sta jij?"
+   ],
+   [
+    "gaan",
+    "go",
+    "ga, gaat, gaat, gaan, ga jij?"
+   ],
+   [
+    "slaan",
+    "hit",
+    "sla, slaat, slaat, slaan, sla jij?"
    ],
    [
     "komen",
-    "come"
+    "come",
+    "kom, komt, komt, komen, kom jij?"
    ],
    [
     "doen",
-    "do"
+    "do",
+    "doe, doet, doet, doen, doe jij?"
    ],
    [
     "willen",
-    "want"
+    "want",
+    "wil, wilt, wil, willen, wil jij?"
    ],
    [
     "kunnen",
-    "can"
+    "can",
+    "kan, kan (kunt), kan, kunnen, kan jij?"
    ],
    [
     "zullen",
-    "shall"
+    "shall",
+    "zal, zal (zult), zal, zullen, zal jij?"
    ],
    [
     "mogen",
-    "may, allowed"
+    "may, allowed",
+    "mag, mag, mag, mogen, mag jij?"
    ],
    [
     "moeten",
-    "must"
+    "must",
+    "moet, moet, moet, moeten, moet jij?"
    ],
    [
     "was / had / zat / ging",
-    "past: was / had / sat / went"
+    "past: was / had / sat / went",
+    "zijn, hebben, zitten, gaan"
    ]
   ]
  },
@@ -1313,512 +1372,6 @@ const WRITING_WORDS = [
    [
     "verzorgen",
     "take care of"
-   ]
-  ]
- },
- {
-  "title": "Small words, learned with their chunks",
-  "rows": [
-   [
-    "in",
-    "in, inside"
-   ],
-   [
-    "in het park",
-    "in the park"
-   ],
-   [
-    "in Amsterdam",
-    "in Amsterdam"
-   ],
-   [
-    "in de bioscoop",
-    "in the cinema"
-   ],
-   [
-    "in de bus",
-    "on the bus"
-   ],
-   [
-    "in mijn huis",
-    "in my house"
-   ],
-   [
-    "met",
-    "with"
-   ],
-   [
-    "met mijn partner",
-    "with my partner"
-   ],
-   [
-    "met de hond",
-    "with the dog"
-   ],
-   [
-    "met wie",
-    "with whom"
-   ],
-   [
-    "met de laptop",
-    "with the laptop"
-   ],
-   [
-    "op",
-    "on, at"
-   ],
-   [
-    "op vakantie",
-    "on holiday"
-   ],
-   [
-    "op de markt",
-    "at the market"
-   ],
-   [
-    "op stoel 5",
-    "on seat 5"
-   ],
-   [
-    "op kantoor",
-    "at the office"
-   ],
-   [
-    "op het strand",
-    "on the beach"
-   ],
-   [
-    "om",
-    "at (a time), to (+ verb)"
-   ],
-   [
-    "om 7 uur",
-    "at 7 o'clock"
-   ],
-   [
-    "om 9 uur",
-    "at 9 o'clock"
-   ],
-   [
-    "om te studeren",
-    "to study"
-   ],
-   [
-    "aan",
-    "about, at (with certain verbs)"
-   ],
-   [
-    "denken aan mijn partner",
-    "think about my partner"
-   ],
-   [
-    "Wat vindt u leuk aan ...?",
-    "what do you like about ...?"
-   ],
-   [
-    "voor",
-    "for, in front of"
-   ],
-   [
-    "voor de klas",
-    "in front of the class"
-   ],
-   [
-    "voor mijn huis",
-    "in front of my house"
-   ],
-   [
-    "voor het kerstdiner",
-    "for the Christmas dinner"
-   ],
-   [
-    "voor mijn tuintje",
-    "for my little garden"
-   ],
-   [
-    "naar",
-    "to"
-   ],
-   [
-    "naar de markt",
-    "to the market"
-   ],
-   [
-    "kijken naar de film",
-    "look at the film"
-   ],
-   [
-    "luisteren naar muziek",
-    "listen to music"
-   ],
-   [
-    "van",
-    "of, about"
-   ],
-   [
-    "het merk van mijn mobiel",
-    "the brand of my mobile"
-   ],
-   [
-    "een oplossing van de problemen",
-    "a solution to the problems"
-   ],
-   [
-    "per",
-    "per, from"
-   ],
-   [
-    "1 keer per week",
-    "once a week"
-   ],
-   [
-    "per 01-01-2027",
-    "from 1 January 2027"
-   ],
-   [
-    "bij",
-    "at (someone's place)"
-   ],
-   [
-    "bij de tandarts",
-    "at the dentist's"
-   ],
-   [
-    "bij de buren",
-    "at the neighbours'"
-   ]
-  ]
- },
- {
-  "title": "The irregular and modal verbs, form by form",
-  "rows": [
-   [
-    "zijn",
-    "be"
-   ],
-   [
-    "ik ben",
-    "I am"
-   ],
-   [
-    "jij / je / u bent",
-    "you are"
-   ],
-   [
-    "hij / zij / het is",
-    "he / she / it is"
-   ],
-   [
-    "wij / jullie / zij zijn",
-    "we / you all / they are"
-   ],
-   [
-    "Ben jij?",
-    "Are you?"
-   ],
-   [
-    "hebben",
-    "have"
-   ],
-   [
-    "ik heb",
-    "I have"
-   ],
-   [
-    "jij / je hebt",
-    "you have"
-   ],
-   [
-    "u heeft",
-    "you (formal) have"
-   ],
-   [
-    "hij / zij / het heeft",
-    "he / she / it has"
-   ],
-   [
-    "wij / jullie / zij hebben",
-    "we / you all / they have"
-   ],
-   [
-    "Heb jij?",
-    "Do you have?"
-   ],
-   [
-    "komen",
-    "come"
-   ],
-   [
-    "ik kom",
-    "I come"
-   ],
-   [
-    "jij / je / u komt",
-    "you come"
-   ],
-   [
-    "hij / zij / het komt",
-    "he / she / it comes"
-   ],
-   [
-    "wij / jullie / zij komen",
-    "we / you all / they come"
-   ],
-   [
-    "Kom jij?",
-    "Do you come?"
-   ],
-   [
-    "doen",
-    "do"
-   ],
-   [
-    "ik doe",
-    "I do"
-   ],
-   [
-    "jij / je / u doet",
-    "you do"
-   ],
-   [
-    "hij / zij / het doet",
-    "he / she / it does"
-   ],
-   [
-    "wij / jullie / zij doen",
-    "we / you all / they do"
-   ],
-   [
-    "Doe jij?",
-    "Do you do?"
-   ],
-   [
-    "staan",
-    "stand"
-   ],
-   [
-    "ik sta",
-    "I stand"
-   ],
-   [
-    "jij / je / u staat",
-    "you stand"
-   ],
-   [
-    "hij / zij / het staat",
-    "he / she / it stands"
-   ],
-   [
-    "wij / jullie / zij staan",
-    "we / you all / they stand"
-   ],
-   [
-    "Sta jij?",
-    "Do you stand?"
-   ],
-   [
-    "gaan",
-    "go"
-   ],
-   [
-    "ik ga",
-    "I go"
-   ],
-   [
-    "jij / je / u gaat",
-    "you go"
-   ],
-   [
-    "hij / zij / het gaat",
-    "he / she / it goes"
-   ],
-   [
-    "wij / jullie / zij gaan",
-    "we / you all / they go"
-   ],
-   [
-    "Ga jij?",
-    "Do you go?"
-   ],
-   [
-    "slaan",
-    "hit"
-   ],
-   [
-    "ik sla",
-    "I hit"
-   ],
-   [
-    "jij / je / u slaat",
-    "you hit"
-   ],
-   [
-    "hij / zij / het slaat",
-    "he / she / it hits"
-   ],
-   [
-    "wij / jullie / zij slaan",
-    "we / you all / they hit"
-   ],
-   [
-    "Sla jij?",
-    "Do you hit?"
-   ],
-   [
-    "willen",
-    "want"
-   ],
-   [
-    "ik wil",
-    "I want"
-   ],
-   [
-    "jij / je / u wilt",
-    "you want"
-   ],
-   [
-    "hij / zij / het wil",
-    "he / she / it wants"
-   ],
-   [
-    "wij / jullie / zij willen",
-    "we / you all / they want"
-   ],
-   [
-    "Wil jij?",
-    "Do you want?"
-   ],
-   [
-    "kunnen",
-    "can, be able to"
-   ],
-   [
-    "ik kan",
-    "I can"
-   ],
-   [
-    "jij / je / u kan (kunt)",
-    "you can"
-   ],
-   [
-    "hij / zij / het kan",
-    "he / she / it can"
-   ],
-   [
-    "wij / jullie / zij kunnen",
-    "we / you all / they can"
-   ],
-   [
-    "Kan jij?",
-    "Can you?"
-   ],
-   [
-    "zullen",
-    "shall"
-   ],
-   [
-    "ik zal",
-    "I shall"
-   ],
-   [
-    "jij / je / u zal (zult)",
-    "you shall"
-   ],
-   [
-    "hij / zij / het zal",
-    "he / she / it shall"
-   ],
-   [
-    "wij / jullie / zij zullen",
-    "we / you all / they shall"
-   ],
-   [
-    "Zal jij?",
-    "Shall you? (a proposal)"
-   ],
-   [
-    "mogen",
-    "may, allowed to"
-   ],
-   [
-    "ik mag",
-    "I may"
-   ],
-   [
-    "jij / je / u mag",
-    "you may"
-   ],
-   [
-    "hij / zij / het mag",
-    "he / she / it may"
-   ],
-   [
-    "wij / jullie / zij mogen",
-    "we / you all / they may"
-   ],
-   [
-    "Mag jij?",
-    "May you?"
-   ],
-   [
-    "moeten",
-    "must (regular)"
-   ],
-   [
-    "ik moet",
-    "I must"
-   ],
-   [
-    "jij / je / u moet",
-    "you must"
-   ],
-   [
-    "hij / zij / het moet",
-    "he / she / it must"
-   ],
-   [
-    "wij / jullie / zij moeten",
-    "we / you all / they must"
-   ],
-   [
-    "Moet jij?",
-    "Must you?"
-   ],
-   [
-    "The past forms",
-    "(same for ik and u)"
-   ],
-   [
-    "was (zijn)",
-    "was"
-   ],
-   [
-    "Ik was 01-09-2026 bij de tandarts.",
-    "I was at the dentist on 01-09-2026."
-   ],
-   [
-    "had (hebben)",
-    "had"
-   ],
-   [
-    "Ik had kiespijn.",
-    "I had toothache."
-   ],
-   [
-    "zat (zitten)",
-    "sat"
-   ],
-   [
-    "Ik zat in bus 356.",
-    "I sat on bus 356."
-   ],
-   [
-    "ging (gaan)",
-    "went"
-   ],
-   [
-    "De bus ging naar Amersfoort.",
-    "The bus went to Amersfoort."
    ]
   ]
  }
