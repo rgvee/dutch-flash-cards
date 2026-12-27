@@ -372,3 +372,49 @@ Meanings marked with * are not glossed in the teacher's documents (they come fro
 | gezond / ongezond | healthy / unhealthy |
 | schadelijk | harmful |
 | verzorgen | take care of |
+
+## 16. Small words, learned with their chunks
+| Dutch | English |
+|---|---|
+| in | in, inside |
+| in het park | in the park |
+| in Amsterdam | in Amsterdam |
+| in de bioscoop | in the cinema |
+| in de bus | on the bus |
+| in mijn huis | in my house |
+| met | with |
+| met mijn partner | with my partner |
+| met de hond | with the dog |
+| met wie | with whom |
+| met de laptop | with the laptop |
+| op | on, at |
+| op vakantie | on holiday |
+| op de markt | at the market |
+| op stoel 5 | on seat 5 |
+| op kantoor | at the office |
+| op het strand | on the beach |
+| om | at (a time), to (+ verb) |
+| om 7 uur | at 7 o'clock |
+| om 9 uur | at 9 o'clock |
+| om te studeren | to study |
+| aan | about, at (with certain verbs) |
+| denken aan mijn partner | think about my partner |
+| Wat vindt u leuk aan ...? | what do you like about ...? |
+| voor | for, in front of |
+| voor de klas | in front of the class |
+| voor mijn huis | in front of my house |
+| voor het kerstdiner | for the Christmas dinner |
+| voor mijn tuintje | for my little garden |
+| naar | to |
+| naar de markt | to the market |
+| kijken naar de film | look at the film |
+| luisteren naar muziek | listen to music |
+| van | of, about |
+| het merk van mijn mobiel | the brand of my mobile |
+| een oplossing van de problemen | a solution to the problems |
+| per | per, from |
+| 1 keer per week | once a week |
+| per 01-01-2027 | from 1 January 2027 |
+| bij | at (someone's place) |
+| bij de tandarts | at the dentist's |
+| bij de buren | at the neighbours' |
